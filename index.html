@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anatomiya fanidan imtihonga tayyorlanish uchun video darsliklar platformasi.">
+  <title>Anatomiya Imtihon — Video Tayyorlanish Platformasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-logo">
+      <div class="logo-icon">🦴</div>
+      <div>
+        <h1>Anatomiya Imtihon</h1>
+        <div class="subtitle">Video tayyorlanish platformasi</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span class="admin-badge" id="adminBadge" style="display:none;">⚡ Admin</span>
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Rejimni almashtirish">🌙</button>
+      <button class="btn mobile-toggle" id="mobileToggle" onclick="toggleSidebar()">☰</button>
+      <button class="btn" id="adminToggleBtn" onclick="openImportModal()">🔐 Admin</button>
+    </div>
+  </header>
+
+  <!-- LAYOUT -->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Savol qidirish..." oninput="filterQuestions(this.value)">
+        </div>
+      </div>
+      <div class="ticket-list" id="ticketList"></div>
+      <div class="sidebar-footer">
+        <span id="statsText">0 bilet · 0 savol</span>
+        <span>💾 LocalStorage</span>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content" id="mainContent">
+
+      <!-- Welcome -->
+      <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-icon">🎓</div>
+        <h2>Anatomiyaga Tayyorlaning!</h2>
+        <p>Chapdan bilet va savolni tanlang. Har bir savol uchun YouTube video javob ko'rsatiladi.</p>
+      </div>
+
+      <!-- Player -->
+      <div class="player-section" id="playerSection" style="display:none;">
+        <div class="player-header">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 200px;">
+              <div class="breadcrumb">
+                <span id="breadTicket">Bilet 1</span> / <span id="breadQuestion">Savol 1</span>
+              </div>
+              <h2 id="questionTitle">Savol matni</h2>
+            </div>
+            <button class="btn btn-learnt-toggle" id="learntToggleBtn" onclick="toggleQuestionLearnt()" style="padding: 8px 14px; font-weight: 600; font-size: 0.78rem;">O'rganilmoqda ⏳</button>
+          </div>
+          <div id="sourceTabs" class="source-tabs"></div>
+        </div>
+
+        <!-- Video + Controls wrapper -->
+        <div class="video-wrapper">
+          <div class="video-container" id="videoContainer">
+            <div class="aspect-ratio">
+              <div id="ytPlayer"></div>
+              <div class="video-placeholder" id="videoPlaceholder">
+                <div class="play-icon">▶</div>
+                <span>Video yuklanmoqda...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls Panel -->
+          <div class="controls-panel" id="userTimeControls" style="display:none;">
+            <div class="controls-row centered">
+              <span class="control-label">⏱ Vaqt oralig'i</span>
+              <div class="time-group">
+                <label>dan</label>
+                <input type="text" class="time-input" id="startTime" placeholder="M:SS">
+                <span class="time-arrow">→</span>
+                <label>gacha</label>
+                <input type="text" class="time-input" id="endTime" placeholder="M:SS">
+              </div>
+              <button class="save-time-btn" onclick="saveTimeSettings()">💾 Saqlash</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- NAVIGATION PANEL -->
+        <div class="navigation-panel" id="navigationPanel">
+          <button class="nav-btn" onclick="prevQuestion()"><span>⏮</span> Oldingi savol</button>
+          <button class="nav-btn" onclick="nextQuestion()">Keyingi savol <span>⏭</span></button>
+        </div>
+
+        <!-- PERSONAL NOTES (Eslatmalar) -->
+        <div class="notes-section" id="notesSection">
+          <button class="notes-toggle-btn" id="notesToggleBtn" onclick="toggleNotesPanel()">
+            <span>📝 Shaxsiy eslatma (Ochish/Yopish)</span>
+            <span class="notes-toggle-icon">▼</span>
+          </button>
+          <div class="notes-body" id="notesBody" style="display: none;">
+            <textarea id="noteTextarea" placeholder="Bu savol bo'yicha shaxsiy eslatmalaringizni yozib qoldiring... (Avtomatik saqlanadi)"></textarea>
+          </div>
+        </div>
+
+        <!-- Admin Panel -->
+        <div class="admin-panel" id="adminPanel" style="display:none;">
+          <div class="admin-panel-header">
+            <h3>⚙️ Video tahrirlash</h3>
+            <div style="display: flex; gap: 8px;">
+              <button class="btn" onclick="exportDataToTSV()">📤 Jadvalni Eksport qilish</button>
+              <button class="btn btn-danger" onclick="deleteCurrentVideo()">🗑 Savolni O'chirish</button>
+            </div>
+          </div>
+          <div class="admin-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>YouTube havola (Hozirgi tanlangan manba uchun)</label>
+                <input type="text" id="adminVideoUrl" placeholder="https://youtube.com/watch?v=...">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Boshlanish (M:SS, ixtiyoriy)</label>
+                <input type="text" id="adminStart" placeholder="M:SS">
+              </div>
+              <div class="form-group">
+                <label>Tugash (M:SS, ixtiyoriy)</label>
+                <input type="text" id="adminEnd" placeholder="M:SS">
+              </div>
+              <div class="form-group">
+                <label>Savol matni</label>
+                <input type="text" id="adminTitle" placeholder="Savol matnini kiriting">
+              </div>
+            </div>
+            <div class="form-row">
+              <button class="btn btn-accent" onclick="saveVideoChanges()">💾 Saqlash</button>
+            </div>
+            
+            <div class="form-row" style="margin-top: 15px; padding-top: 15px; border-top: 1px dashed var(--border);">
+              <div class="form-group" style="flex: 1;">
+                <label>➕ Hozirgi savolga yangi video manba qo'shish</label>
+                <div style="display: flex; gap: 8px;">
+                  <input type="text" id="newSourceUrl" placeholder="YouTube havola kiritish... (masalan: url (Kanal nomi))" style="flex: 1;">
+                  <button class="btn btn-accent" onclick="addNewSourceToCurrent()">Qo'shish</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="addModal">
+    <div class="modal">
+      <h3>➕ Yangi savol qo'shish</h3>
+      <div class="admin-form">
+        <div class="form-group">
+          <label>Bilet raqami</label>
+          <input type="number" id="modalTicket" min="1" placeholder="1">
+        </div>
+        <div class="form-group">
+          <label>Savol matni</label>
+          <input type="text" id="modalTitle" placeholder="Savol matnini kiriting">
+        </div>
+        <div class="form-group">
+          <label>YouTube havola</label>
+          <input type="text" id="modalUrl" placeholder="https://youtube.com/watch?v=...">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Boshlanish (s)</label>
+            <input type="number" id="modalStart" min="0" value="0">
+          </div>
+          <div class="form-group">
+            <label>Tugash (s)</label>
+            <input type="number" id="modalEnd" min="0" value="0">
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeModal()">Bekor qilish</button>
+        <button class="btn btn-accent" onclick="addNewQuestion()">Qo'shish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Modal -->
+  <div class="modal-overlay" id="importModal">
+    <div class="modal" style="max-width: 650px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+        <h3>📥 Ma'lumotlarni Import Qilish</h3>
+        <button class="btn" onclick="toggleAdmin()" id="innerAdminBtn" style="font-size: 0.7rem; padding: 4px 8px;">✏️ Tahrirlash rejimi (On/Off)</button>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 10px;">
+        Excel yoki Google Sheets'dan 4 ta ustunni nusxalab shu yerga tashlang:<br>
+        <strong>Bilet № | Savol | Turi | YouTube Manbalar</strong>
+      </p>
+      <textarea id="importTextarea" placeholder="Jadvalni bu yerga tashlang..." rows="10" style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-input); color: var(--text-primary); font-family: var(--font); font-size: 0.85rem; resize: vertical; outline: none; margin-bottom: 16px;"></textarea>
+      
+      <div class="modal-actions">
+        <button class="btn" onclick="closeImportModal()">Bekor qilish</button>
+        <button class="btn btn-accent" onclick="processImport()">Jadvaldan Import qilish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="app.js"></script>
+</body>
+</html>

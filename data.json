@@ -1,0 +1,3328 @@
+[
+  {
+    "ticket": 1,
+    "questions": [
+      {
+        "id": "1-1-1784371829478-463",
+        "title": "Bo‘yin umurtqalari tuzilishi va o‘ziga xosligi",
+        "videos": [
+          {
+            "videoId": "gqlPLfxntC4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "zmRgDFAtcMc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "lOPyhCRIO5k",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "1-2-1784371829478-425",
+        "title": "So‘lak bezlari",
+        "videos": [
+          {
+            "videoId": "mWLo4y34f_A",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "zxdjEFxgXNw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "_22f-LslWIg",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 2,
+    "questions": [
+      {
+        "id": "2-1-1784371829478-219",
+        "title": "Ko‘krak umurtqalari tuzilishi va o‘ziga xosligi",
+        "videos": [
+          {
+            "videoId": "S0QkifeFqdg",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "6qS8qk2IlUw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "3kpVMFoh-5Y",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "2-2-1784371829478-231",
+        "title": "Oshqozon osti bezi",
+        "videos": [
+          {
+            "videoId": "KvdLA9qEEzw",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "c8hXHvktuj4",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "PXTGyVju49M",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 3,
+    "questions": [
+      {
+        "id": "3-1-1784371829478-930",
+        "title": "Bel umurtqalari tuzilishi va o‘ziga xosligi",
+        "videos": [
+          {
+            "videoId": "zmRgDFAtcMc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gqlPLfxntC4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "7LFadcV__zA",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "3-2-1784371829478-184",
+        "title": "Morfo-funksional birlik nima?",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 4,
+    "questions": [
+      {
+        "id": "4-1-1784371829478-17",
+        "title": "Atlas va Axis tuzilishi",
+        "videos": [
+          {
+            "videoId": "gqlPLfxntC4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "7LFadcV__zA",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "lOPyhCRIO5k",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "4-2-1784371829478-328",
+        "title": "Jigarning morfo-funksional birligi",
+        "videos": [
+          {
+            "videoId": "n9S0kSzN6gs",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 5,
+    "questions": [
+      {
+        "id": "5-1-1784371829478-124",
+        "title": "Dumg‘aza suyagining tuzilishi",
+        "videos": [
+          {
+            "videoId": "3kpVMFoh-5Y",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "86MxAypd2v4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "205F2S4lpCg",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "5-2-1784371829478-651",
+        "title": "Jigar qon bilan ta’minlanishining o‘ziga xosligi",
+        "videos": [
+          {
+            "videoId": "y8FcRqEOlQ8",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "KUgA1Cg2q9U",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Q-ujtKuRATs",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "CqtQALXskDU",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Xkrpm6qYtxM",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 6,
+    "questions": [
+      {
+        "id": "6-1-1784371829478-638",
+        "title": "Qovurg‘a turlari va tuzilishi",
+        "videos": [
+          {
+            "videoId": "3kpVMFoh-5Y",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "205F2S4lpCg",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "QT9vWiCpPmI",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "6-2-1784371829478-457",
+        "title": "Buyrakning ajoyib to‘ri - rete mirabile renalis",
+        "videos": [
+          {
+            "videoId": "5wM3giBqeFk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 7,
+    "questions": [
+      {
+        "id": "7-1-1784371829478-816",
+        "title": "To‘sh suyagi tuzilishi, erkaklar va ayollar to‘sh suyagining farqlari, unung ahamiyati",
+        "videos": [
+          {
+            "videoId": "205F2S4lpCg",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "RKxFAzvQqiE",
+            "channel": "Rasulova Mohigul Matyoqubovna",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "7-2-1784371829478-287",
+        "title": "O‘t qopi tuzilishi",
+        "videos": [
+          {
+            "videoId": "ALxXedSww2U",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "n9S0kSzN6gs",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "tLh-yO4haqQ",
+            "channel": "DoktorAbbosjon",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 8,
+    "questions": [
+      {
+        "id": "8-1-1784371829478-18",
+        "title": "O‘mrov suyagi tuzilishi",
+        "videos": [
+          {
+            "videoId": "k2X2UNXRNS8",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "_yWCkgpJDes",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "3kpVMFoh-5Y",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "8-2-1784371829478-885",
+        "title": "O‘t yo‘llari",
+        "videos": [
+          {
+            "videoId": "ALxXedSww2U",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "vHcFkinYHcI",
+            "channel": "i Med Team",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "tLh-yO4haqQ",
+            "channel": "DoktorAbbosjon",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 9,
+    "questions": [
+      {
+        "id": "9-1-1784371829478-753",
+        "title": "Kurak suyagining tuzilishi",
+        "videos": [
+          {
+            "videoId": "_yWCkgpJDes",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "3kpVMFoh-5Y",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "qYWJtawOS2I",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "9-2-1784371829478-456",
+        "title": "Qorinparda tuzilishi va ahamiyati",
+        "videos": [
+          {
+            "videoId": "lI4I07RMKAc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "e_83VxTsBLc",
+            "channel": "Medical Planet��",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "ymg8wDpKFwo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 10,
+    "questions": [
+      {
+        "id": "10-1-1784371829478-659",
+        "title": "Yelka suyagi tuzilishi",
+        "videos": [
+          {
+            "videoId": "NmrA4xT9-0A",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gvBPUUWr8vU",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "GDG7fFNjFWg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "10-2-1784371829478-938",
+        "title": "Qorinparda hosilalari",
+        "videos": [
+          {
+            "videoId": "lI4I07RMKAc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "e_83VxTsBLc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "ymg8wDpKFwo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 11,
+    "questions": [
+      {
+        "id": "11-1-1784371829478-578",
+        "title": "Bilak suyagi tuzilishi",
+        "videos": [
+          {
+            "videoId": "NmrA4xT9-0A",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "GDG7fFNjFWg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "qYWJtawOS2I",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "11-2-1784371829478-419",
+        "title": "Qorinparda bo‘shlig‘ining qismlari",
+        "videos": [
+          {
+            "videoId": "xNIKlCuuHyA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "quZ0yexEQkQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 12,
+    "questions": [
+      {
+        "id": "12-1-1784371829478-357",
+        "title": "Tirsak suyagining tuzilishi",
+        "videos": [
+          {
+            "videoId": "NmrA4xT9-0A",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "GDG7fFNjFWg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "sZzDZEPU9fM",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "12-2-1784371829478-302",
+        "title": "Erkaklar va ayollar qorinparda tuzilishidagi farqlar",
+        "videos": [
+          {
+            "videoId": "e_83VxTsBLc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gK1qtNlXNmw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "uEUAQyA5qT0",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 13,
+    "questions": [
+      {
+        "id": "13-1-1784371829478-807",
+        "title": "Qo‘l panjasi suyaklarini sanang",
+        "videos": [
+          {
+            "videoId": "DfpIMQBaPEI",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "13-2-1784371829478-425",
+        "title": "Duglas cho‘ntagi va uning amaliy ahamiyati",
+        "videos": [
+          {
+            "videoId": "SPJU0GeBkPY",
+            "channel": "Med UZ",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "DfpIMQBaPEI",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 14,
+    "questions": [
+      {
+        "id": "14-1-1784371829478-944",
+        "title": "Kaft suyaklari",
+        "videos": [
+          {
+            "videoId": "9IIlbPVEBEw",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "NmrA4xT9-0A",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "630vagJOtcM",
+            "channel": "DoktorAbbosjon",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "14-2-1784371829478-668",
+        "title": "Winslov teshigi joylashuvi va unung amaliy ahamiyati",
+        "videos": [
+          {
+            "videoId": "9G2ExS3rlZs",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "PehcOaqs9LY",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "c90xQy7hmb8",
+            "channel": "",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 15,
+    "questions": [
+      {
+        "id": "15-1-1784371829478-743",
+        "title": "Qo‘l barmoq suyaklari, falangalar. Ular rentgenogrammasining amaliy ahamiyati",
+        "videos": []
+      },
+      {
+        "id": "15-2-1784371829478-462",
+        "title": "Nafas tizimi a’zolari tasnifi",
+        "videos": [
+          {
+            "videoId": "0r9-Px4C6jg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "6zegXm5OEoA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 16,
+    "questions": [
+      {
+        "id": "16-1-1784371829478-194",
+        "title": "Chanoq suyagi, butun chanoq, erkaklar va ayollar butun chanog‘i tuzilishining farqlari",
+        "videos": [
+          {
+            "videoId": "vZzBXAHIiIg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "iiumSZFRXzE",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "QT9vWiCpPmI",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "16-2-1784371829478-228",
+        "title": "Burun bo‘shlig‘i",
+        "videos": [
+          {
+            "videoId": "96g6yyl85lw",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "R4i0t-yH4Lw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "F_X35QSJTRM",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 17,
+    "questions": [
+      {
+        "id": "17-1-1784371829478-83",
+        "title": "Son suyagi",
+        "videos": [
+          {
+            "videoId": "z3-V1WQa5-w",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "O8hpmsoEq9w",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "_cV1tINrrWY",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "17-2-1784371829478-842",
+        "title": "Yuqori burun yo‘li tuzilishining o‘ziga xosligi va uning amaliy ahamiyati",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 18,
+    "questions": [
+      {
+        "id": "18-1-1784371829478-243",
+        "title": "Katta boldir suyagi",
+        "videos": [
+          {
+            "videoId": "z3-V1WQa5-w",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "O8hpmsoEq9w",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "nvdUURAq3jI",
+            "channel": "DoktorAbbosjon",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "18-2-1784371829478-990",
+        "title": "Burun yondosh bo‘shliqlari va ularning ahamiyati",
+        "videos": [
+          {
+            "videoId": "96g6yyl85lw",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "R4i0t-yH4Lw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "8pZP_PMxCPo",
+            "channel": "SamMU Education",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 19,
+    "questions": [
+      {
+        "id": "19-1-1784371829478-712",
+        "title": "Kichik boldir suyagi",
+        "videos": [
+          {
+            "videoId": "z3-V1WQa5-w",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "O8hpmsoEq9w",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "nvdUURAq3jI",
+            "channel": "DoktorAbbosjon",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "19-2-1784371829478-677",
+        "title": "Ponasimon suyak bo‘shlig‘i tuzilishining o‘ziga xosligi va unung amaliy-klinik ahamiyati",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 20,
+    "questions": [
+      {
+        "id": "20-1-1784371829478-589",
+        "title": "Oyoq panjasi suyaklari tasnifi va yassi oyoqlilikning rivojlanishi",
+        "videos": [
+          {
+            "videoId": "QT9vWiCpPmI",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "_yWCkgpJDes",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "wChtgFspNIo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "20-2-1784371829478-453",
+        "title": "Yuqorigi jag‘ suyagi bo‘shlig‘i tuzilishining o‘ziga xosligi va uning klinik ahamiyati",
+        "videos": [
+          {
+            "videoId": "cNNRlADHZ3o",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "quZ0yexEQkQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "R4i0t-yH4Lw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 21,
+    "questions": [
+      {
+        "id": "21-1-1784371829478-247",
+        "title": "Peshona suyagi",
+        "videos": [
+          {
+            "videoId": "y2tK69TTbYQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "owOn4DdGb9s",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "dFsIshdaGes",
+            "channel": "KVARTAL",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "21-2-1784371829478-532",
+        "title": "Burun chig‘anoqlari va ularning ahamiyati",
+        "videos": [
+          {
+            "videoId": "R4i0t-yH4Lw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "5B65k2IJHOI",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 22,
+    "questions": [
+      {
+        "id": "22-1-1784371829478-340",
+        "title": "Tepa suyagi",
+        "videos": [
+          {
+            "videoId": "t6Wk-vJqn_I",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Nk3ECx38d0A",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "qYWJtawOS2I",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "22-2-1784371829478-643",
+        "title": "Hiqildoq tuzilishi, erkaklar va ayollardagi farqi",
+        "videos": [
+          {
+            "videoId": "Xbeg1PO9Tmk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "n9S0kSzN6gs",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "RwgceHlzc58",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 23,
+    "questions": [
+      {
+        "id": "23-1-1784371829478-123",
+        "title": "Ensa suyagi",
+        "videos": [
+          {
+            "videoId": "t6Wk-vJqn_I",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "LKYDPUv_36I",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "w-55cd4vewM",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "23-2-1784371829478-592",
+        "title": "Hiqildoq tuzilishi",
+        "videos": [
+          {
+            "videoId": "mpPX2HYH5OM",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "zf1oOo6NqIg",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "f42--7-XraE",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 24,
+    "questions": [
+      {
+        "id": "24-1-1784371829478-648",
+        "title": "G‘alvirsimon suyak",
+        "videos": [
+          {
+            "videoId": "owOn4DdGb9s",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "oi1xUaSgyNQ",
+            "channel": "Oliy Tibbiyot",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gAy044HMCxM",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "24-2-1784371829478-244",
+        "title": "Kekirdak tuzilishi va yarim tog‘aylarining ahamiyati",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 25,
+    "questions": [
+      {
+        "id": "25-1-1784371829478-708",
+        "title": "Quymich suyagi",
+        "videos": [
+          {
+            "videoId": "VsIGyL2cNew",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "iiumSZFRXzE",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "25-2-1784371829478-836",
+        "title": "O‘ng va chap bosh bronxlar tuzilishi, bir-biridan farqi, uning sabablari",
+        "videos": [
+          {
+            "videoId": "dZu7_WaWI5o",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "-FfO0DlB4wQ",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "yTcUx9FwB_4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 26,
+    "questions": [
+      {
+        "id": "26-1-1784371829478-972",
+        "title": "Chakka suyagi tuzilishi va unung o‘ziga xosligi",
+        "videos": [
+          {
+            "videoId": "RqInIxnFKFg",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Eplac1umSf8",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Sc6LpEoS9GQ",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "26-2-1784371829478-405",
+        "title": "O‘ng va chap o‘pkalar tuzilishi, bir-biridan farqi, uning sabablari",
+        "videos": [
+          {
+            "videoId": "renUlKho0So",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "dZu7_WaWI5o",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "p_vzuoel0HU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 27,
+    "questions": [
+      {
+        "id": "27-1-1784371829478-160",
+        "title": "Chakka suyagi kanallari",
+        "videos": [
+          {
+            "videoId": "Eplac1umSf8",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Sc6LpEoS9GQ",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "7Gl6HoQuNYA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "27-2-1784371829478-62",
+        "title": "O‘pkaning morfo-funksional birligi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 28,
+    "questions": [
+      {
+        "id": "28-1-1784371829478-26",
+        "title": "Yuqorigi jag‘ suyagi",
+        "videos": [
+          {
+            "videoId": "gMcKJTl4oVw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "xaQNEyzwVTg",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Ev98G9lXRMA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "28-2-1784371829478-253",
+        "title": "Bronxial daraxt",
+        "videos": [
+          {
+            "videoId": "O6mubra8xmQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "p_vzuoel0HU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "WbEdiw_KjK8",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 29,
+    "questions": [
+      {
+        "id": "29-1-1784371829478-933",
+        "title": "Pastki jag‘ suyagi tuzilishi va jinsiy farqi",
+        "videos": [
+          {
+            "videoId": "gMcKJTl4oVw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "dFsIshdaGes",
+            "channel": "KVARTAL",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "esLl7G1uMag",
+            "channel": "KVARTAL",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "29-2-1784371829478-24",
+        "title": "Alveolyar daraxt",
+        "videos": [
+          {
+            "videoId": "f42--7-XraE",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "ALxXedSww2U",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 30,
+    "questions": [
+      {
+        "id": "30-1-1784371829478-33",
+        "title": "Ko‘z kosasi",
+        "videos": [
+          {
+            "videoId": "05IFHbAPsYI",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "bezJFbNtGNE",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "4XQXb4cxAdA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "30-2-1784371829478-974",
+        "title": "O‘pkaning respirator parenximasi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 31,
+    "questions": [
+      {
+        "id": "31-1-1784371829478-798",
+        "title": "Burun bo‘shlig‘i",
+        "videos": [
+          {
+            "videoId": "96g6yyl85lw",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "R4i0t-yH4Lw",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "F_X35QSJTRM",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "31-2-1784371829478-536",
+        "title": "Plevra tuzilishi: varoqlari, qismlari, cho‘ntaklari, qorinparda bilan o‘xshashligi",
+        "videos": [
+          {
+            "videoId": "p_vzuoel0HU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 32,
+    "questions": [
+      {
+        "id": "32-1-1784371829478-903",
+        "title": "Kallaning tashqi asosi",
+        "videos": []
+      },
+      {
+        "id": "32-2-1784371829478-410",
+        "title": "O‘ng o‘pka pastki bo‘lagi ko‘proq yallig‘lanishining anatomik sabablari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 33,
+    "questions": [
+      {
+        "id": "33-1-1784371829478-192",
+        "title": "Kallaning ichki asosi",
+        "videos": [
+          {
+            "videoId": "4XQXb4cxAdA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "33-2-1784371829478-519",
+        "title": "Ayirish tizimi a’zolari tasnifi",
+        "videos": [
+          {
+            "videoId": "0r9-Px4C6jg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0FsI2AbJp24",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 34,
+    "questions": [
+      {
+        "id": "34-1-1784371829478-281",
+        "title": "Qanot – tanglay chuqurchasi",
+        "videos": [
+          {
+            "videoId": "wEkN2UH8Snk",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "qefGNUOLmzk",
+            "channel": "Dental.uzb1",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "4XQXb4cxAdA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "34-2-1784371829478-305",
+        "title": "Buyrak golotopiyasi va qoplamalari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 35,
+    "questions": [
+      {
+        "id": "35-1-1784371829478-892",
+        "title": "Chakka chuqurchasi",
+        "videos": [
+          {
+            "videoId": "4XQXb4cxAdA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "35-2-1784371829478-138",
+        "title": "Buyrakning masroskopik tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 36,
+    "questions": [
+      {
+        "id": "36-1-1784371829478-161",
+        "title": "Chakka osti chuqurchasi",
+        "videos": [
+          {
+            "videoId": "4XQXb4cxAdA",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "VEFgoV_6mWo",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "36-2-1784371829478-977",
+        "title": "Buyrakni tutib turuvchi aparat",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 37,
+    "questions": [
+      {
+        "id": "37-1-1784371829478-115",
+        "title": "Yangi tug‘ilgan chaqaloqdagi liqildoqlar va ularning ahamiyati",
+        "videos": [
+          {
+            "videoId": "Df0a4w5fePg",
+            "channel": "Med Club | Dr.Akhmedov",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "37-2-1784371829478-790",
+        "title": "Buyrakning morfo-funksional birligi va uning tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 38,
+    "questions": [
+      {
+        "id": "38-1-1784371829478-970",
+        "title": "Erkaklar va ayollar kalla suyagining farqlari",
+        "videos": [
+          {
+            "videoId": "uEUAQyA5qT0",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "205F2S4lpCg",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "38-2-1784371829478-318",
+        "title": "Buyrak qon bilan ta’minlanishi va uning o‘ziga xosligi, buyrakning ajoyib to‘ri",
+        "videos": [
+          {
+            "videoId": "85lvDlfeiwk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "J0kcAwY0Ne4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "WP7COTsI7_Y",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 39,
+    "questions": [
+      {
+        "id": "39-1-1784371829478-408",
+        "title": "Birlashuvlar tasnifi",
+        "videos": []
+      },
+      {
+        "id": "39-2-1784371829478-330",
+        "title": "Siydik nayi tuzilishi",
+        "videos": [
+          {
+            "videoId": "oNLDApXO5tY",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0r9-Px4C6jg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "RwgceHlzc58",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 40,
+    "questions": [
+      {
+        "id": "40-1-1784371829478-593",
+        "title": "Suyaklarning uzliksiz birlashuvi turlari",
+        "videos": [
+          {
+            "videoId": "wChtgFspNIo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "40-2-1784371829478-564",
+        "title": "Siydik qopi tuzilishi",
+        "videos": [
+          {
+            "videoId": "oNLDApXO5tY",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0r9-Px4C6jg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "RwgceHlzc58",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 41,
+    "questions": [
+      {
+        "id": "41-1-1784371829478-558",
+        "title": "Suyaklarning sinovial birlashuvlari",
+        "videos": [
+          {
+            "videoId": "vZzBXAHIiIg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "41-2-1784371829478-651",
+        "title": "Siydik chiqarish kanali, erkaklar va ayollar siydik chiqarish kanali tuzilishining farqlari",
+        "videos": [
+          {
+            "videoId": "gK1qtNlXNmw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "oNLDApXO5tY",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "RwgceHlzc58",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 42,
+    "questions": [
+      {
+        "id": "42-1-1784371829478-94",
+        "title": "Suyak choklari va turlari",
+        "videos": []
+      },
+      {
+        "id": "42-2-1784371829478-536",
+        "title": "Erkaklar jinsiy tizimi a’zolarining tasnifi",
+        "videos": [
+          {
+            "videoId": "kCK-CFDKcyI",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "W9QGTxxBcMg",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0FsI2AbJp24",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 43,
+    "questions": [
+      {
+        "id": "43-1-1784371829478-167",
+        "title": "Vaqtinchalik va doimiy tog‘ay birlashuvlar",
+        "videos": []
+      },
+      {
+        "id": "43-2-1784371829478-307",
+        "title": "Urug‘don va uning ortig‘i tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 44,
+    "questions": [
+      {
+        "id": "44-1-1784371829478-42",
+        "title": "Bo’g‘imning asosiy komponentlari",
+        "videos": []
+      },
+      {
+        "id": "44-2-1784371829478-165",
+        "title": "Urug‘ olib ketuvchi yo‘l va urug‘ pufakchasi",
+        "videos": [
+          {
+            "videoId": "kCK-CFDKcyI",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "W9QGTxxBcMg",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "J2YoPxBX8pU",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 45,
+    "questions": [
+      {
+        "id": "45-1-1784371829478-99",
+        "title": "Oddiy bo‘g‘imlar",
+        "videos": [
+          {
+            "videoId": "gpI6Cq5xZuo",
+            "channel": "ADTI.anatomiya",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "45-2-1784371829478-850",
+        "title": "Prostata bezi tuzilishi",
+        "videos": [
+          {
+            "videoId": "bUFHFQ5aJYk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 46,
+    "questions": [
+      {
+        "id": "46-1-1784371829478-101",
+        "title": "Murakkab bo‘g‘imlar",
+        "videos": []
+      },
+      {
+        "id": "46-2-1784371829478-936",
+        "title": "Ayollar jinsiy tizimi a’zolari tasnifi",
+        "videos": [
+          {
+            "videoId": "0FsI2AbJp24",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "bmCJ2gJlmQ8",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "kCK-CFDKcyI",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 47,
+    "questions": [
+      {
+        "id": "47-1-1784371829478-595",
+        "title": "Kompleks bo‘g‘imlar",
+        "videos": []
+      },
+      {
+        "id": "47-2-1784371829478-517",
+        "title": "Tuxumdonlar tuzilishi",
+        "videos": [
+          {
+            "videoId": "n8tp-wM0nHk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0FsI2AbJp24",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "bmCJ2gJlmQ8",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 48,
+    "questions": [
+      {
+        "id": "48-1-1784371829478-918",
+        "title": "Hamkor bo‘g‘imlar",
+        "videos": []
+      },
+      {
+        "id": "48-2-1784371829478-20",
+        "title": "Bachadon qismlari va devorining tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 49,
+    "questions": [
+      {
+        "id": "49-1-1784371829478-171",
+        "title": "Bo‘g‘imlarning asosiy harakat turlari - bo‘g‘imlar biomexanikasi",
+        "videos": []
+      },
+      {
+        "id": "49-2-1784371829478-550",
+        "title": "Endokrin tizim bezlari tasnifi",
+        "videos": [
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "ItpDNg6arCY",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "5wM3giBqeFk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 50,
+    "questions": [
+      {
+        "id": "50-1-1784371829478-900",
+        "title": "Bo‘g‘im yuzalarining turlari va bo‘g‘im yuzalarini moslashtiruvchi tuzilmalar",
+        "videos": []
+      },
+      {
+        "id": "50-2-1784371829478-516",
+        "title": "Markaziy endokrin bezlar va ularning tuzilishi",
+        "videos": [
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "EDBddYmQdo8",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "5wM3giBqeFk",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 51,
+    "questions": [
+      {
+        "id": "51-1-1784371829478-343",
+        "title": "Yarim bo‘g‘imlar va ularning keng tarqalgan patologiyasi",
+        "videos": []
+      },
+      {
+        "id": "51-2-1784371829478-499",
+        "title": "Qalqonsimon va qalqonorti bezlari tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 52,
+    "questions": [
+      {
+        "id": "52-1-1784371829478-556",
+        "title": "Kalla suyaklarining birlashuvlari",
+        "videos": [
+          {
+            "videoId": "bezJFbNtGNE",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "vZzBXAHIiIg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "XcfgmSw2oJQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "52-2-1784371829478-444",
+        "title": "Ayrisimon bez tuzilishi va yoshga xos xususiyati",
+        "videos": [
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "1YRWS8_kCUA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "f42--7-XraE",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 53,
+    "questions": [
+      {
+        "id": "53-1-1784371829478-514",
+        "title": "Umurtqalarning o‘zaro birlashuvlari",
+        "videos": []
+      },
+      {
+        "id": "53-2-1784371829478-270",
+        "title": "Buyrak usti bezi tuzilishi",
+        "videos": [
+          {
+            "videoId": "1XSwFO9VIb4",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "0r9-Px4C6jg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 54,
+    "questions": [
+      {
+        "id": "54-1-1784371829478-830",
+        "title": "Atlant-ensa bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "617L7IOIlEA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "54-2-1784371829478-481",
+        "title": "Jinsiy bezlarning endokrin qismi",
+        "videos": [
+          {
+            "videoId": "J8i5-uLlgig",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "8J93QMMd5HU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "1YRWS8_kCUA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 55,
+    "questions": [
+      {
+        "id": "55-1-1784371829478-28",
+        "title": "Chakka-pastki jag‘ bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "GSMPhJAJgww",
+            "channel": "Makhamadjon Gulamov",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gMcKJTl4oVw",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gpI6Cq5xZuo",
+            "channel": "ADTI.anatomiya",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "55-2-1784371829478-414",
+        "title": "Yurak klapanlari tuzilishi",
+        "videos": [
+          {
+            "videoId": "4TFga_00uV4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "Ely8xxDzbrA",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "nm3U5eGJgg0",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 56,
+    "questions": [
+      {
+        "id": "56-1-1784371829478-971",
+        "title": "Qovurg‘alarning umurtqalarga birlashuvi",
+        "videos": []
+      },
+      {
+        "id": "56-2-1784371829478-831",
+        "title": "Yurak devorining qavatlari",
+        "videos": [
+          {
+            "videoId": "4TFga_00uV4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "sHBGZbyC97Y",
+            "channel": "Khan Academy Uzbek",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 57,
+    "questions": [
+      {
+        "id": "57-1-1784371829478-431",
+        "title": "Qovurg‘alarning to‘sh suyagiga birlashuvi",
+        "videos": []
+      },
+      {
+        "id": "57-2-1784371829478-574",
+        "title": "Yurakning o‘tkazuvchi sistemasi",
+        "videos": [
+          {
+            "videoId": "4TFga_00uV4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "DK6YVz1u35o",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "nm3U5eGJgg0",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 58,
+    "questions": [
+      {
+        "id": "58-1-1784371829478-744",
+        "title": "To‘sh-o‘mrov bog‘imi",
+        "videos": []
+      },
+      {
+        "id": "58-2-1784371829478-258",
+        "title": "Perikard tuzilishi va uning ahamiyati",
+        "videos": [
+          {
+            "videoId": "vEvo8ACgV_w",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "4TFga_00uV4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "fn9BC4OeRws",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 59,
+    "questions": [
+      {
+        "id": "59-1-1784371829478-974",
+        "title": "Yelka bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "yghhLyzCdMQ",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "XcfgmSw2oJQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "wVxeaF-TiwM",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "59-2-1784371829478-186",
+        "title": "Qon tomirlari tasnifi",
+        "videos": [
+          {
+            "videoId": "61Sa7VcP8d4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "hwSMg6LmbHo",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "DFpHMzfIHP8",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 60,
+    "questions": [
+      {
+        "id": "60-1-1784371829478-864",
+        "title": "Tirsak bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "yghhLyzCdMQ",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gpI6Cq5xZuo",
+            "channel": "ADTI.anatomiya",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "wChtgFspNIo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "60-2-1784371829478-905",
+        "title": "Yurakning xususiy qon aylanish doirasi",
+        "videos": [
+          {
+            "videoId": "DK6YVz1u35o",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "61Sa7VcP8d4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "4TFga_00uV4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 61,
+    "questions": [
+      {
+        "id": "61-1-1784371829478-758",
+        "title": "Chanoq-son bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "vZzBXAHIiIg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "k35pRn5FvCo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "XcfgmSw2oJQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "61-2-1784371829478-983",
+        "title": "Kichik qon aylanish doirasi",
+        "videos": [
+          {
+            "videoId": "4DRV65HWhaU",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "KsvnH4VEKYg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "hwSMg6LmbHo",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 62,
+    "questions": [
+      {
+        "id": "62-1-1784371829478-513",
+        "title": "Tizza bo‘g‘imi",
+        "videos": [
+          {
+            "videoId": "vZzBXAHIiIg",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "wChtgFspNIo",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "gpI6Cq5xZuo",
+            "channel": "ADTI.anatomiya",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "62-2-1784371829478-326",
+        "title": "Katta qon aylanish doirasi",
+        "videos": [
+          {
+            "videoId": "hwSMg6LmbHo",
+            "channel": "Dofamin jamoasi",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 63,
+    "questions": [
+      {
+        "id": "63-1-1784371829478-949",
+        "title": "Muskullar tuzilishiga ko‘ra tasnifi",
+        "videos": []
+      },
+      {
+        "id": "63-2-1784371829478-618",
+        "title": "Villiziy va Zaxarchenko halqalari",
+        "videos": [
+          {
+            "videoId": "KlCUEd4STa0",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "zRg3p8hz0eM",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "PzefUr7igUY",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 64,
+    "questions": [
+      {
+        "id": "64-1-1784371829478-499",
+        "title": "Muskullarning joylashuviga ko‘ra tasnifi",
+        "videos": []
+      },
+      {
+        "id": "64-2-1784371829478-641",
+        "title": "Aorta yoyi va uning tarmoqlari",
+        "videos": [
+          {
+            "videoId": "61Sa7VcP8d4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "BgJrRr75K-w",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "3f2fVtko01A",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 65,
+    "questions": [
+      {
+        "id": "65-1-1784371829478-420",
+        "title": "Muskullarning bajaradigan vazifasiga ko‘ra tasnifi",
+        "videos": []
+      },
+      {
+        "id": "65-2-1784371829478-552",
+        "title": "Yelka bosh poyasi va uning tarmoqlari",
+        "videos": [
+          {
+            "videoId": "-shVm2FAFZ4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "IxX0ogJIk0c",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "lS2OzGWYuS0",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 66,
+    "questions": [
+      {
+        "id": "66-1-1784371829478-339",
+        "title": "Muskullarning yordamchi aparatlari",
+        "videos": []
+      },
+      {
+        "id": "66-2-1784371829478-837",
+        "title": "O‘mrov osti arteriyasi va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 67,
+    "questions": [
+      {
+        "id": "67-1-1784371829478-857",
+        "title": "Bosh muskullari",
+        "videos": [
+          {
+            "videoId": "nRznZWkDkCI",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "GyZKhq_EhKU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "y6SG_fRseqQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "67-2-1784371829478-196",
+        "title": "Qo‘ltiq osti arteriyasi va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 68,
+    "questions": [
+      {
+        "id": "68-1-1784371829478-584",
+        "title": "Chaynov muskullari",
+        "videos": []
+      },
+      {
+        "id": "68-2-1784371829478-576",
+        "title": "Yelka arteriyasi va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 69,
+    "questions": [
+      {
+        "id": "69-1-1784371829478-809",
+        "title": "Mimika muskullari",
+        "videos": [
+          {
+            "videoId": "swzmIWmIu5I",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "nRznZWkDkCI",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "GyZKhq_EhKU",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "69-2-1784371829478-891",
+        "title": "Bilak tirsak artertiyasi va ularning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 70,
+    "questions": [
+      {
+        "id": "70-1-1784371829478-106",
+        "title": "Bo‘yin muskullari",
+        "videos": []
+      },
+      {
+        "id": "70-2-1784371829478-481",
+        "title": "Ko‘krak aortasi va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 71,
+    "questions": [
+      {
+        "id": "71-1-1784371829478-707",
+        "title": "Ko‘krak muskullari",
+        "videos": []
+      },
+      {
+        "id": "71-2-1784371829478-696",
+        "title": "Qorin aortasi va uning toq visseral tarmoqlari",
+        "videos": [
+          {
+            "videoId": "bbG_SKIHR2Q",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "lI4I07RMKAc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "j1pENHiGGtE",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 72,
+    "questions": [
+      {
+        "id": "72-1-1784371829478-45",
+        "title": "Qorin muskullari",
+        "videos": []
+      },
+      {
+        "id": "72-2-1784371829478-936",
+        "title": "Qorin aortasi va uning juft visseral tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 73,
+    "questions": [
+      {
+        "id": "73-1-1784371829478-969",
+        "title": "Gavdaning orqa guruh muskullari",
+        "videos": []
+      },
+      {
+        "id": "73-2-1784371829478-239",
+        "title": "Homilada qon aylanishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 74,
+    "questions": [
+      {
+        "id": "74-1-1784371829478-634",
+        "title": "Qo‘l kamari muskullari",
+        "videos": []
+      },
+      {
+        "id": "74-2-1784371829478-118",
+        "title": "Tashqi yonbosh arteriyasi va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 75,
+    "questions": [
+      {
+        "id": "75-1-1784371829478-51",
+        "title": "Yelka muskullari",
+        "videos": []
+      },
+      {
+        "id": "75-2-1784371829478-35",
+        "title": "Ichki yonbosh arteriyasi va uning tarmoqlari",
+        "videos": [
+          {
+            "videoId": "BdcyqaCISQk",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "61Sa7VcP8d4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "cFEAoDbmV4g",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 76,
+    "questions": [
+      {
+        "id": "76-1-1784371829478-255",
+        "title": "Qizilo’ngach tuzilishi",
+        "videos": []
+      },
+      {
+        "id": "76-2-1784371829478-211",
+        "title": "Son arteriyasi va uning tarmoqlari",
+        "videos": [
+          {
+            "videoId": "61Sa7VcP8d4",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "h2ON0OL57xQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "3f2fVtko01A",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 77,
+    "questions": [
+      {
+        "id": "77-1-1784371829478-760",
+        "title": "Bilak-tirsak muskullari",
+        "videos": []
+      },
+      {
+        "id": "77-2-1784371829478-503",
+        "title": "Venalar tuzilishining umumiy prinsiplari va venalarda qon harakatini ta’minlovchi omillar",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 78,
+    "questions": [
+      {
+        "id": "78-1-1784371829478-626",
+        "title": "Qo‘l panjasi muskullari",
+        "videos": []
+      },
+      {
+        "id": "78-2-1784371829478-472",
+        "title": "Jigar darvoza venasining hosil bo‘lishi va pordal gipertenziya sabablari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 79,
+    "questions": [
+      {
+        "id": "79-1-1784371829478-856",
+        "title": "Chanoqning ichki muskullari",
+        "videos": [
+          {
+            "videoId": "xkSa1oRGeWw",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "aRDkoG7ncng",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "79-2-1784371829478-51",
+        "title": "Pastki kovak vena hosil bo‘lishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 80,
+    "questions": [
+      {
+        "id": "80-1-1784371829478-346",
+        "title": "Chanoqning tashqi muskullari",
+        "videos": []
+      },
+      {
+        "id": "80-2-1784371829478-936",
+        "title": "Nerv sistemasining morfologik va funksional tasnifi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 81,
+    "questions": [
+      {
+        "id": "81-1-1784371829478-455",
+        "title": "Son muskullari",
+        "videos": []
+      },
+      {
+        "id": "81-2-1784371829478-395",
+        "title": "Orqa miya tashqi tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 82,
+    "questions": [
+      {
+        "id": "82-1-1784371829478-331",
+        "title": "Boldir muskullari",
+        "videos": []
+      },
+      {
+        "id": "82-2-1784371829478-556",
+        "title": "Orqa miya ichki tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 83,
+    "questions": [
+      {
+        "id": "83-1-1784371829478-109",
+        "title": "Oyoq panjasi muskullari",
+        "videos": []
+      },
+      {
+        "id": "83-2-1784371829478-446",
+        "title": "Orqa miya pardalari",
+        "videos": [
+          {
+            "videoId": "_ICjHLhHQPc",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 84,
+    "questions": [
+      {
+        "id": "84-1-1784371829478-152",
+        "title": "Ichki a’zolarning ko‘ndalang targ‘il muskullari",
+        "videos": []
+      },
+      {
+        "id": "84-2-1784371829478-225",
+        "title": "Bosh miya qismlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 85,
+    "questions": [
+      {
+        "id": "85-1-1784371829478-597",
+        "title": "Hazm tizimi a’zolarining tasnifi",
+        "videos": []
+      },
+      {
+        "id": "85-2-1784371829478-631",
+        "title": "Bosh miya yarim sharlari yuqorigi yon yuzasi pushta va egatlari",
+        "videos": [
+          {
+            "videoId": "yTcUx9FwB_4",
+            "channel": "Ad Astra",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "avDfry7rQpA",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "5d_2jp3KlEQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 86,
+    "questions": [
+      {
+        "id": "86-1-1784371829478-276",
+        "title": "Lunj, chaqaloqlar lunjining o‘ziga xos tuzilishi va unung amaliy ahamiyati",
+        "videos": []
+      },
+      {
+        "id": "86-2-1784371829478-815",
+        "title": "Bosh miya poyasi tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 87,
+    "questions": [
+      {
+        "id": "87-1-1784371829478-942",
+        "title": "Og‘iz bo‘shlig‘i qismlari, chegarasi",
+        "videos": [
+          {
+            "videoId": "HIXF3ZzzDVI",
+            "channel": "Med UZ",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "87-2-1784371829478-56",
+        "title": "Bosh miya qorinchalari va likvorodinamika, gidrosefaliya kelib chiqish sabablari",
+        "videos": [
+          {
+            "videoId": "_hMQCpoFu0k",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 88,
+    "questions": [
+      {
+        "id": "88-1-1784371829478-586",
+        "title": "Tishlar tasnifi",
+        "videos": []
+      },
+      {
+        "id": "88-2-1784371829478-104",
+        "title": "12 juft bosh miya nervlari va ularning chiqish joylari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 89,
+    "questions": [
+      {
+        "id": "89-1-1784371829478-864",
+        "title": "Tishlarning ichki va tashqi tuzilishi",
+        "videos": []
+      },
+      {
+        "id": "89-2-1784371829478-285",
+        "title": "12 juft bosh miya nervlarining funksional klassifikatsiyasi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 90,
+    "questions": [
+      {
+        "id": "90-1-1784371829478-117",
+        "title": "Periodont va paradont",
+        "videos": []
+      },
+      {
+        "id": "90-2-1784371829478-860",
+        "title": "Orqa miya nervlarining hosil bo‘lishi, chigallar hosil bo‘lishining ahamiyati",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 91,
+    "questions": [
+      {
+        "id": "91-1-1784371829478-132",
+        "title": "Til: qismlari, yuzalari va so‘rg‘ishlari",
+        "videos": []
+      },
+      {
+        "id": "91-2-1784371829478-228",
+        "title": "Bo‘yin chigali va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 92,
+    "questions": [
+      {
+        "id": "92-1-1784371829478-284",
+        "title": "Qattiq va yumshoq tanglay",
+        "videos": [
+          {
+            "videoId": "quZ0yexEQkQ",
+            "channel": "Medoptimal",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "mWLo4y34f_A",
+            "channel": "Medical Planet🪐",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "videoId": "HIXF3ZzzDVI",
+            "channel": "Med UZ",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "92-2-1784371829478-917",
+        "title": "Yelka chigalining hosil bo‘lishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 93,
+    "questions": [
+      {
+        "id": "93-1-1784371829478-2",
+        "title": "Pirogov-Valdeyer limfoepitelial halqasi",
+        "videos": []
+      },
+      {
+        "id": "93-2-1784371829478-856",
+        "title": "Bel-dumgvaza chigali va uning tarmoqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 94,
+    "questions": [
+      {
+        "id": "94-1-1784371829478-773",
+        "title": "Halqum tuzilishi va qismlari",
+        "videos": []
+      },
+      {
+        "id": "94-2-1784371829478-455",
+        "title": "Vegetativ nerv tizimi tasnisfi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 95,
+    "questions": [
+      {
+        "id": "95-1-1784371829478-968",
+        "title": "Qizilo‘ngach tuzilishi",
+        "videos": []
+      },
+      {
+        "id": "95-2-1784371829478-86",
+        "title": "Simpatik va parasimpatik nervlarning farqlari",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 96,
+    "questions": [
+      {
+        "id": "96-1-1784371829478-890",
+        "title": "Qizilo‘ngachning anatomik va fiziologik toraymalari, ularning ahamiyati",
+        "videos": []
+      },
+      {
+        "id": "96-2-1784371829478-605",
+        "title": "Ko‘rish a’zosi va analizatori tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 97,
+    "questions": [
+      {
+        "id": "97-1-1784371829478-141",
+        "title": "Oshqozon tuzilishi",
+        "videos": []
+      },
+      {
+        "id": "97-2-1784371829478-353",
+        "title": "Eshitish a’zosi va analizatori tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 98,
+    "questions": [
+      {
+        "id": "98-1-1784371829478-732",
+        "title": "Ichaklar tasnifi",
+        "videos": []
+      },
+      {
+        "id": "98-2-1784371829478-314",
+        "title": "Muvozanat analizatori",
+        "videos": [
+          {
+            "videoId": "XaUhYHHfTgM",
+            "channel": "BuxDPI",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ticket": 99,
+    "questions": [
+      {
+        "id": "99-1-1784371829478-164",
+        "title": "O‘n ikki barmoq ichak tuzilishi",
+        "videos": []
+      },
+      {
+        "id": "99-2-1784371829478-260",
+        "title": "Limfa tizimi: limfa tomirlari va limfa tuguni tuzilishi",
+        "videos": []
+      }
+    ]
+  },
+  {
+    "ticket": 100,
+    "questions": [
+      {
+        "id": "100-1-1784371829478-867",
+        "title": "Ingichka va yo‘g‘on ichak tuzilishining farqlari",
+        "videos": [
+          {
+            "videoId": "CPBe0_67Imw",
+            "channel": "Morphine",
+            "start": 0,
+            "end": 0
+          }
+        ]
+      },
+      {
+        "id": "100-2-1784371829478-709",
+        "title": "Teri va teri hosilalari",
+        "videos": []
+      }
+    ]
+  }
+]
