@@ -746,7 +746,7 @@ function applyAdminState() {
 function toggleAdmin() {
   if (!isAdmin) {
     const pw = prompt("Admin parolini kiriting:");
-    if (pw !== "admin123") {
+    if (pw !== "Akbarjon2007") {
       showToast("Noto'g'ri parol!", "error");
       return;
     }
