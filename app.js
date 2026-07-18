@@ -30,12 +30,175 @@ let ytPlayer = null;
 let ytReady = false;
 let endTimeInterval = null;
 
+// Supabase and auth state
+const useSupabase = window.SUPABASE_CONFIG && window.SUPABASE_CONFIG.url && window.SUPABASE_CONFIG.anonKey;
+let supabaseClient = null;
+if (useSupabase) {
+  supabaseClient = supabase.createClient(window.SUPABASE_CONFIG.url, window.SUPABASE_CONFIG.anonKey);
+}
+
+let currentUserSession = null;
+let learntQuestions = [];
+let bookmarkedQuestions = [];
+let questionNotes = {};
+
+// ===== DATABASE ADAPTER LAYER =====
+
+async function apiSignUp(email, password) {
+  if (useSupabase) {
+    const { data, error } = await supabaseClient.auth.signUp({ email, password });
+    if (error) throw error;
+    if (data.user) {
+      const { error: profileError } = await supabaseClient
+        .from('profiles')
+        .insert([{ id: data.user.id, role: 'user' }]);
+      if (profileError) console.error("Error creating profile:", profileError);
+    }
+    return data;
+  } else {
+    let mockUsers = JSON.parse(localStorage.getItem('anatomyMockUsers')) || [];
+    if (mockUsers.some(u => u.email === email)) {
+      throw new Error("Bu email allaqachon ro'yxatdan o'tgan.");
+    }
+    const role = (email === 'admin@gmail.com' || email.startsWith('admin@')) ? 'admin' : 'user';
+    const newUser = { id: 'mock-' + Date.now(), email, password, role };
+    mockUsers.push(newUser);
+    localStorage.setItem('anatomyMockUsers', JSON.stringify(mockUsers));
+    return { user: newUser };
+  }
+}
+
+async function apiSignIn(email, password) {
+  if (useSupabase) {
+    const { data, error } = await supabaseClient.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+    const { data: profile, error: profileError } = await supabaseClient
+      .from('profiles')
+      .select('role')
+      .eq('id', data.user.id)
+      .single();
+    let role = 'user';
+    if (profile && !profileError) {
+      role = profile.role;
+    }
+    currentUserSession = { user: data.user, role };
+    return currentUserSession;
+  } else {
+    let mockUsers = JSON.parse(localStorage.getItem('anatomyMockUsers')) || [];
+    const user = mockUsers.find(u => u.email === email && u.password === password);
+    if (!user) {
+      throw new Error("Email yoki parol noto'g'ri.");
+    }
+    currentUserSession = { user: { id: user.id, email: user.email }, role: user.role };
+    localStorage.setItem('anatomyMockSession', JSON.stringify(currentUserSession));
+    return currentUserSession;
+  }
+}
+
+async function apiSignOut() {
+  if (useSupabase) {
+    await supabaseClient.auth.signOut();
+  } else {
+    localStorage.removeItem('anatomyMockSession');
+  }
+  currentUserSession = null;
+  isAdmin = false;
+  learntQuestions = [];
+  bookmarkedQuestions = [];
+  questionNotes = {};
+}
+
+async function apiLoadProgress() {
+  if (!currentUserSession || !currentUserSession.user) return;
+  
+  if (useSupabase) {
+    const { data, error } = await supabaseClient
+      .from('user_progress')
+      .select('question_id, is_learnt, is_bookmarked, note')
+      .eq('user_id', currentUserSession.user.id);
+    if (error) {
+      console.error("Error loading progress from Supabase:", error);
+      return;
+    }
+    learntQuestions = [];
+    bookmarkedQuestions = [];
+    questionNotes = {};
+    if (data) {
+      data.forEach(row => {
+        if (row.is_learnt) learntQuestions.push(row.question_id);
+        if (row.is_bookmarked) bookmarkedQuestions.push(row.question_id);
+        if (row.note) questionNotes[row.question_id] = row.note;
+      });
+    }
+  } else {
+    const userId = currentUserSession.user.id;
+    let progress = JSON.parse(localStorage.getItem('anatomyMockProgress_' + userId)) || { learnt: [], bookmarked: [], notes: {} };
+    learntQuestions = progress.learnt || [];
+    bookmarkedQuestions = progress.bookmarked || [];
+    questionNotes = progress.notes || {};
+  }
+}
+
+async function apiSaveProgress(questionId, fields) {
+  if (!currentUserSession || !currentUserSession.user) return;
+
+  // Update local memory state first
+  if ('is_learnt' in fields) {
+    const idx = learntQuestions.indexOf(questionId);
+    if (fields.is_learnt) {
+      if (idx === -1) learntQuestions.push(questionId);
+    } else {
+      if (idx !== -1) learntQuestions.splice(idx, 1);
+    }
+  }
+  if ('is_bookmarked' in fields) {
+    const idx = bookmarkedQuestions.indexOf(questionId);
+    if (fields.is_bookmarked) {
+      if (idx === -1) bookmarkedQuestions.push(questionId);
+    } else {
+      if (idx !== -1) bookmarkedQuestions.splice(idx, 1);
+    }
+  }
+  if ('note' in fields) {
+    questionNotes[questionId] = fields.note;
+  }
+
+  if (useSupabase) {
+    const upsertData = {
+      user_id: currentUserSession.user.id,
+      question_id: questionId,
+      ...fields
+    };
+    const { error } = await supabaseClient
+      .from('user_progress')
+      .upsert(upsertData, { onConflict: 'user_id,question_id' });
+    if (error) {
+      console.error("Error saving progress to Supabase:", error);
+    }
+  } else {
+    const userId = currentUserSession.user.id;
+    let progress = {
+      learnt: learntQuestions,
+      bookmarked: bookmarkedQuestions,
+      notes: questionNotes
+    };
+    localStorage.setItem('anatomyMockProgress_' + userId, JSON.stringify(progress));
+  }
+  updateUserProgress();
+}
+
 // ===== INIT =====
 async function init() {
   initTheme();
   await loadData();
-  renderTickets();
-  updateStats();
+  
+  // Set DB mode text in sidebar footer
+  const modeText = document.getElementById('dbModeText');
+  if (modeText) {
+    modeText.textContent = useSupabase ? "⚡ Supabase DB" : "💾 LocalStorage";
+  }
+
+  await checkAuthSession();
 }
 
 // ===== DATA MANAGEMENT (data.json) =====
@@ -112,14 +275,6 @@ function renderTickets(filter = '') {
   const container = document.getElementById('ticketList');
   container.innerHTML = '';
   const filterLower = filter.toLowerCase();
-  
-  // Get learnt questions list
-  let learntList = [];
-  try {
-    learntList = JSON.parse(localStorage.getItem('anatomyLearntQuestions')) || [];
-  } catch (e) {
-    learntList = [];
-  }
 
   appData.forEach((ticket) => {
     // Kamida bitta savolida video havola bo'lmagan bilet
@@ -157,7 +312,8 @@ function renderTickets(filter = '') {
         ${displayQuestions.map((q, i) => {
           const firstChannel = q.videos && q.videos[0] && q.videos[0].channel;
           const hasVideo = q.videos && q.videos.length > 0 && q.videos[0].videoId;
-          const isLearnt = learntList.includes(q.id);
+          const isLearnt = learntQuestions.includes(q.id);
+          const isBookmarked = bookmarkedQuestions.includes(q.id);
           return `
             <div class="question-item ${currentQuestion && currentQuestion.id === q.id ? 'active' : ''} ${isLearnt ? 'learnt-item' : ''}" 
                  onclick="selectQuestion('${q.id}')" id="q-${q.id}">
@@ -167,6 +323,7 @@ function renderTickets(filter = '') {
                 ${!hasVideo ? '<span class="no-video-dot" title="Video mavjud emas"></span>' : ''}
                 ${firstChannel ? `<div style="font-size:0.68rem;color:var(--text-muted);margin-top:2px;">📺 ${firstChannel}</div>` : ''}
               </div>
+              ${isBookmarked ? '<span class="bookmark-indicator" title="Saqlangan">🔖</span>' : ''}
               ${isLearnt ? '<span class="learnt-checkmark">✓</span>' : ''}
             </div>
           `;
@@ -236,6 +393,7 @@ function selectQuestion(qId) {
 
   // Update learnt status toggle button
   updateLearntButtonState();
+  updateBookmarkButtonState();
 
   // Load and display personal note
   loadQuestionNote();
@@ -542,8 +700,7 @@ function extractVideoId(url) {
 }
 
 // ===== ADMIN REJIMI =====
-function toggleAdmin() {
-  isAdmin = !isAdmin;
+function applyAdminState() {
   const badge = document.getElementById('adminBadge');
   const panel = document.getElementById('adminPanel');
   const timeControls = document.getElementById('userTimeControls');
@@ -557,7 +714,6 @@ function toggleAdmin() {
   if (isAdmin) {
     document.body.classList.add('admin-mode');
     if (btn) btn.classList.add('btn-accent');
-    showToast("Admin rejim yoqildi", "success");
 
     // "Qo'shish" tugmasini qo'shish
     if (!document.getElementById('addQuestionBtn')) {
@@ -572,20 +728,43 @@ function toggleAdmin() {
     // Admin maydonlarini to'ldirish
     if (currentQuestion && currentQuestion.videos && currentQuestion.videos[currentVideoIndex]) {
       const v = currentQuestion.videos[currentVideoIndex];
-      document.getElementById('adminVideoUrl').value = `https://youtube.com/watch?v=${v.videoId}`;
+      document.getElementById('adminVideoUrl').value = v.videoId ? `https://youtube.com/watch?v=${v.videoId}` : '';
       document.getElementById('adminStart').value = secondsToMmss(v.start);
       document.getElementById('adminEnd').value = secondsToMmss(v.end);
       document.getElementById('adminTitle').value = currentQuestion.title;
     }
   } else {
     document.body.classList.remove('admin-mode');
-    btn.classList.remove('btn-accent');
-    showToast("Admin rejim o'chirildi", "success");
+    if (btn) btn.classList.remove('btn-accent');
     const addBtn = document.getElementById('addQuestionBtn');
     if (addBtn) addBtn.remove();
   }
 
   if (currentQuestion) renderSourceTabs(currentQuestion);
+}
+
+function toggleAdmin() {
+  if (!isAdmin) {
+    const pw = prompt("Admin parolini kiriting:");
+    if (pw !== "admin123") {
+      showToast("Noto'g'ri parol!", "error");
+      return;
+    }
+    isAdmin = true;
+    localStorage.setItem('isAdmin', 'true');
+    showToast("Admin rejim yoqildi", "success");
+  } else {
+    logoutAdmin();
+    return;
+  }
+  applyAdminState();
+}
+
+function logoutAdmin() {
+  isAdmin = false;
+  localStorage.removeItem('isAdmin');
+  showToast("Admin rejimidan chiqildi", "success");
+  location.reload();
 }
 
 function saveVideoChanges() {
@@ -987,6 +1166,166 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// Keyboard Shortcuts Listener
+document.addEventListener('keydown', (e) => {
+  // Prevent shortcuts when user is typing in inputs or textareas
+  const activeTag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
+  if (activeTag === 'input' || activeTag === 'textarea') {
+    return;
+  }
+
+  if (e.ctrlKey && e.key === 'ArrowRight') {
+    e.preventDefault();
+    nextQuestion();
+  } else if (e.ctrlKey && e.key === 'ArrowLeft') {
+    e.preventDefault();
+    prevQuestion();
+  }
+});
+
+// ===== AUTH UI & LOGIC HANDLERS =====
+
+function switchAuthTab(tab) {
+  const tabLogin = document.getElementById('tabLogin');
+  const tabRegister = document.getElementById('tabRegister');
+  const loginForm = document.getElementById('loginForm');
+  const registerForm = document.getElementById('registerForm');
+
+  if (tab === 'login') {
+    tabLogin.classList.add('active');
+    tabRegister.classList.remove('active');
+    loginForm.style.display = 'flex';
+    registerForm.style.display = 'none';
+  } else {
+    tabLogin.classList.remove('active');
+    tabRegister.classList.add('active');
+    loginForm.style.display = 'none';
+    registerForm.style.display = 'flex';
+  }
+}
+
+async function handleLogin(event) {
+  event.preventDefault();
+  const email = document.getElementById('loginEmail').value.trim();
+  const password = document.getElementById('loginPassword').value;
+
+  try {
+    showToast("Tizimga kirilmoqda...", "success");
+    await apiSignIn(email, password);
+    showToast("Tizimga muvaffaqiyatli kirdingiz!", "success");
+    await checkAuthSession();
+    
+    // Clear form fields
+    document.getElementById('loginEmail').value = '';
+    document.getElementById('loginPassword').value = '';
+  } catch (error) {
+    showToast(error.message || "Kirishda xatolik yuz berdi.", "error");
+  }
+}
+
+async function handleRegister(event) {
+  event.preventDefault();
+  const email = document.getElementById('registerEmail').value.trim();
+  const password = document.getElementById('registerPassword').value;
+  const confirmPassword = document.getElementById('registerConfirmPassword').value;
+
+  if (password !== confirmPassword) {
+    showToast("Parollar mos kelmadi!", "error");
+    return;
+  }
+
+  try {
+    showToast("Ro'yxatdan o'tilmoqda...", "success");
+    await apiSignUp(email, password);
+    showToast("Muvaffaqiyatli ro'yxatdan o'tdingiz! Endi tizimga kiring.", "success");
+    switchAuthTab('login');
+    
+    // Clear form fields
+    document.getElementById('registerEmail').value = '';
+    document.getElementById('registerPassword').value = '';
+    document.getElementById('registerConfirmPassword').value = '';
+  } catch (error) {
+    showToast(error.message || "Ro'yxatdan o'tishda xatolik yuz berdi.", "error");
+  }
+}
+
+async function handleLogout() {
+  if (confirm("Haqiqatan ham tizimdan chiqmoqchimisiz?")) {
+    await apiSignOut();
+    showToast("Tizimdan chiqildi.", "success");
+    location.reload();
+  }
+}
+
+function updateUserProfileBlock() {
+  const emailEl = document.getElementById('userEmail');
+  if (emailEl && currentUserSession && currentUserSession.user) {
+    emailEl.textContent = currentUserSession.user.email;
+    emailEl.title = currentUserSession.user.email;
+  }
+  updateUserProgress();
+}
+
+function updateUserProgress() {
+  const flatQuestions = getFlatQuestions();
+  const total = flatQuestions.length;
+  if (total === 0) return;
+  const learntCount = learntQuestions.filter(id => flatQuestions.some(q => q.id === id)).length;
+  const percent = Math.round((learntCount / total) * 100);
+  
+  const percentLabel = document.getElementById('userProgressPercent');
+  const barFill = document.getElementById('userProgressBarFill');
+  if (percentLabel) percentLabel.textContent = `${percent}%`;
+  if (barFill) barFill.style.width = `${percent}%`;
+}
+
+async function checkAuthSession() {
+  if (useSupabase) {
+    try {
+      const { data: { session } } = await supabaseClient.auth.getSession();
+      if (session) {
+        const { data: profile } = await supabaseClient
+          .from('profiles')
+          .select('role')
+          .eq('id', session.user.id)
+          .single();
+        let role = 'user';
+        if (profile) role = profile.role;
+        currentUserSession = { user: session.user, role };
+        isAdmin = (role === 'admin');
+      } else {
+        currentUserSession = null;
+        isAdmin = false;
+      }
+    } catch (e) {
+      console.error("Auth status loading failed:", e);
+      currentUserSession = null;
+      isAdmin = false;
+    }
+  } else {
+    const sessionStr = localStorage.getItem('anatomyMockSession');
+    if (sessionStr) {
+      currentUserSession = JSON.parse(sessionStr);
+      isAdmin = (currentUserSession.role === 'admin');
+    } else {
+      currentUserSession = null;
+      isAdmin = false;
+    }
+  }
+
+  const authModal = document.getElementById('authModal');
+  if (currentUserSession) {
+    if (authModal) authModal.style.display = 'none';
+    await apiLoadProgress();
+    updateUserProfileBlock();
+    applyAdminState();
+    renderTickets();
+    updateStats();
+  } else {
+    if (authModal) authModal.style.display = 'flex';
+  }
+}
+
 // ===== NAVIGATION, NOTES & PROGRESS TRACKING =====
 
 // Flat list of all questions helper
@@ -1023,26 +1362,19 @@ function nextQuestion() {
 }
 
 // Progress tracking logic
-function toggleQuestionLearnt() {
+async function toggleQuestionLearnt() {
   if (!currentQuestion) return;
   const qId = currentQuestion.id;
-  let learntList = [];
-  try {
-    learntList = JSON.parse(localStorage.getItem('anatomyLearntQuestions')) || [];
-  } catch (e) {
-    learntList = [];
-  }
+  const isLearnt = learntQuestions.includes(qId);
 
-  const idx = learntList.indexOf(qId);
-  if (idx === -1) {
-    learntList.push(qId);
+  await apiSaveProgress(qId, { is_learnt: !isLearnt });
+  
+  if (!isLearnt) {
     showToast("Savol o'rganildi deb belgilandi ✔️", "success");
   } else {
-    learntList.splice(idx, 1);
     showToast("Savol o'rganilmoqda holatiga qaytarildi ⏳", "success");
   }
 
-  localStorage.setItem('anatomyLearntQuestions', JSON.stringify(learntList));
   updateLearntButtonState();
   renderTickets();
 }
@@ -1051,20 +1383,45 @@ function updateLearntButtonState() {
   const btn = document.getElementById('learntToggleBtn');
   if (!btn || !currentQuestion) return;
   
-  let learntList = [];
-  try {
-    learntList = JSON.parse(localStorage.getItem('anatomyLearntQuestions')) || [];
-  } catch (e) {
-    learntList = [];
-  }
-
-  const isLearnt = learntList.includes(currentQuestion.id);
+  const isLearnt = learntQuestions.includes(currentQuestion.id);
   if (isLearnt) {
     btn.textContent = "O'rgandim ✔️";
     btn.classList.add('learnt');
   } else {
     btn.textContent = "O'rganilmoqda ⏳";
     btn.classList.remove('learnt');
+  }
+}
+
+// Bookmarks logic
+async function toggleQuestionBookmarked() {
+  if (!currentQuestion) return;
+  const qId = currentQuestion.id;
+  const isBookmarked = bookmarkedQuestions.includes(qId);
+  
+  await apiSaveProgress(qId, { is_bookmarked: !isBookmarked });
+  
+  if (!isBookmarked) {
+    showToast("Savol saqlanganlar ro'yxatiga qo'shildi 🔖", "success");
+  } else {
+    showToast("Savol saqlanganlar ro'yxatidan olib tashlandi", "success");
+  }
+  
+  updateBookmarkButtonState();
+  renderTickets();
+}
+
+function updateBookmarkButtonState() {
+  const btn = document.getElementById('bookmarkToggleBtn');
+  if (!btn || !currentQuestion) return;
+  
+  const isBookmarked = bookmarkedQuestions.includes(currentQuestion.id);
+  if (isBookmarked) {
+    btn.classList.add('bookmarked');
+    btn.title = "Saqlangan (Olib tashlash)";
+  } else {
+    btn.classList.remove('bookmarked');
+    btn.title = "Saqlab qo'yish";
   }
 }
 
@@ -1087,52 +1444,26 @@ function toggleNotesPanel() {
 function loadQuestionNote() {
   const textarea = document.getElementById('noteTextarea');
   if (!textarea || !currentQuestion) return;
-  
-  let notes = {};
-  try {
-    notes = JSON.parse(localStorage.getItem('anatomyNotes')) || {};
-  } catch (e) {
-    notes = {};
-  }
-  
-  textarea.value = notes[currentQuestion.id] || "";
+  textarea.value = questionNotes[currentQuestion.id] || "";
 }
 
-// Setup Auto-save for notes
-document.addEventListener('DOMContentLoaded', () => {
-  const textarea = document.getElementById('noteTextarea');
-  if (textarea) {
-    textarea.addEventListener('input', () => {
-      if (!currentQuestion) return;
-      let notes = {};
-      try {
-        notes = JSON.parse(localStorage.getItem('anatomyNotes')) || {};
-      } catch (e) {
-        notes = {};
-      }
-      
-      notes[currentQuestion.id] = textarea.value;
-      localStorage.setItem('anatomyNotes', JSON.stringify(notes));
-    });
-  }
-});
-
-// Keyboard Shortcuts Listener
-document.addEventListener('keydown', (e) => {
-  // Prevent shortcuts when user is typing in inputs or textareas
-  const activeTag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
-  if (activeTag === 'input' || activeTag === 'textarea') {
-    return;
-  }
-
-  if (e.ctrlKey && e.key === 'ArrowRight') {
-    e.preventDefault();
-    nextQuestion();
-  } else if (e.ctrlKey && e.key === 'ArrowLeft') {
-    e.preventDefault();
-    prevQuestion();
-  }
-});
+// Setup Auto-save for notes with debounce
+let notesTimeout = null;
+function handleNotesInput() {
+  if (!currentQuestion) return;
+  const noteText = document.getElementById('noteTextarea').value;
+  
+  if (notesTimeout) clearTimeout(notesTimeout);
+  notesTimeout = setTimeout(async () => {
+    await apiSaveProgress(currentQuestion.id, { note: noteText });
+  }, 500);
+}
 
 // ===== START =====
 document.addEventListener('DOMContentLoaded', init);
+document.addEventListener('DOMContentLoaded', () => {
+  const textarea = document.getElementById('noteTextarea');
+  if (textarea) {
+    textarea.addEventListener('input', handleNotesInput);
+  }
+});

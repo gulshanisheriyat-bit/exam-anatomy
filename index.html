@@ -12,7 +12,8 @@
   <!-- HEADER -->
   <header class="header" id="header">
     <div class="header-logo">
-      <div class="logo-icon">🦴</div>
+      <button class="btn mobile-toggle" id="mobileToggle" onclick="toggleSidebar()">☰</button>
+      <div class="logo-icon">💀</div>
       <div>
         <h1>Anatomiya Imtihon</h1>
         <div class="subtitle">Video tayyorlanish platformasi</div>
@@ -21,8 +22,7 @@
     <div class="header-actions">
       <span class="admin-badge" id="adminBadge" style="display:none;">⚡ Admin</span>
       <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Rejimni almashtirish">🌙</button>
-      <button class="btn mobile-toggle" id="mobileToggle" onclick="toggleSidebar()">☰</button>
-      <button class="btn" id="adminToggleBtn" onclick="openImportModal()">🔐 Admin</button>
+      <button class="btn" id="adminToggleBtn" onclick="toggleAdmin()">🔐 Admin</button>
     </div>
   </header>
 
@@ -38,9 +38,27 @@
         </div>
       </div>
       <div class="ticket-list" id="ticketList"></div>
+      
+      <!-- User Profile Block -->
+      <div class="user-profile-block" id="userProfileBlock">
+        <div class="user-info">
+          <span class="user-email" id="userEmail">yuklanmoqda...</span>
+          <button class="logout-btn" onclick="handleLogout()" title="Chiqish">🚪</button>
+        </div>
+        <div class="user-progress-container">
+          <div class="progress-bar-label">
+            <span>O'rganildi:</span>
+            <span id="userProgressPercent">0%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="userProgressBarFill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
       <div class="sidebar-footer">
         <span id="statsText">0 bilet · 0 savol</span>
-        <span>💾 LocalStorage</span>
+        <span id="dbModeText">💾 LocalStorage</span>
       </div>
     </aside>
 
@@ -64,7 +82,10 @@
               </div>
               <h2 id="questionTitle">Savol matni</h2>
             </div>
-            <button class="btn btn-learnt-toggle" id="learntToggleBtn" onclick="toggleQuestionLearnt()" style="padding: 8px 14px; font-weight: 600; font-size: 0.78rem;">O'rganilmoqda ⏳</button>
+            <div style="display: flex; gap: 8px; align-items: center;">
+              <button class="btn btn-bookmark-toggle" id="bookmarkToggleBtn" onclick="toggleQuestionBookmarked()" title="Saqlab qo'yish" style="padding: 8px 14px; font-size: 0.85rem;">🔖</button>
+              <button class="btn btn-learnt-toggle" id="learntToggleBtn" onclick="toggleQuestionLearnt()" style="padding: 8px 14px; font-weight: 600; font-size: 0.78rem;">O'rganilmoqda ⏳</button>
+            </div>
           </div>
           <div id="sourceTabs" class="source-tabs"></div>
         </div>
@@ -120,6 +141,7 @@
             <h3>⚙️ Video tahrirlash</h3>
             <div style="display: flex; gap: 8px;">
               <button class="btn" onclick="exportDataToTSV()">📤 Jadvalni Eksport qilish</button>
+              <button class="btn btn-danger" onclick="logoutAdmin()">🚪 Chiqish (Logout)</button>
               <button class="btn btn-danger" onclick="deleteCurrentVideo()">🗑 Savolni O'chirish</button>
             </div>
           </div>
@@ -164,6 +186,50 @@
     </main>
   </div>
 
+  <!-- Auth Modal Overlay -->
+  <div class="auth-overlay" id="authModal" style="display: none;">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <div class="logo-icon">💀</div>
+        <h2>Anatomiya Imtihon</h2>
+      </div>
+      <div class="auth-tabs">
+        <button class="auth-tab-btn active" id="tabLogin" onclick="switchAuthTab('login')">Tizimga kirish</button>
+        <button class="auth-tab-btn" id="tabRegister" onclick="switchAuthTab('register')">Ro'yxatdan o'tish</button>
+      </div>
+      
+      <!-- Login Form -->
+      <form id="loginForm" onsubmit="handleLogin(event)" class="auth-form">
+        <div class="form-group">
+          <label for="loginEmail">Email manzilingiz</label>
+          <input type="email" id="loginEmail" placeholder="email@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Parol</label>
+          <input type="password" id="loginPassword" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-accent auth-submit-btn">Kirish</button>
+      </form>
+      
+      <!-- Register Form -->
+      <form id="registerForm" onsubmit="handleRegister(event)" class="auth-form" style="display: none;">
+        <div class="form-group">
+          <label for="registerEmail">Email manzilingiz</label>
+          <input type="email" id="registerEmail" placeholder="email@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="registerPassword">Parol</label>
+          <input type="password" id="registerPassword" placeholder="••••••••" minlength="6" required>
+        </div>
+        <div class="form-group">
+          <label for="registerConfirmPassword">Parolni tasdiqlang</label>
+          <input type="password" id="registerConfirmPassword" placeholder="••••••••" minlength="6" required>
+        </div>
+        <button type="submit" class="btn btn-accent auth-submit-btn">Ro'yxatdan o'tish</button>
+      </form>
+    </div>
+  </div>
+
   <!-- Modal -->
   <div class="modal-overlay" id="addModal">
     <div class="modal">
@@ -204,7 +270,6 @@
     <div class="modal" style="max-width: 650px;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
         <h3>📥 Ma'lumotlarni Import Qilish</h3>
-        <button class="btn" onclick="toggleAdmin()" id="innerAdminBtn" style="font-size: 0.7rem; padding: 4px 8px;">✏️ Tahrirlash rejimi (On/Off)</button>
       </div>
       <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 10px;">
         Excel yoki Google Sheets'dan 4 ta ustunni nusxalab shu yerga tashlang:<br>
@@ -222,6 +287,8 @@
   <!-- Toast -->
   <div class="toast" id="toast"></div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
   <script src="https://www.youtube.com/iframe_api"></script>
   <script src="app.js"></script>
 </body>

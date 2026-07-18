@@ -1,0 +1,3 @@
+# Gitga yuklash (github-ga push qilish kerak bo'lgan)
+node_modules/
+.env
